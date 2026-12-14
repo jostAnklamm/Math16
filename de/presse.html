@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pressemitteilung zu Math16, dem Zahlenrätsel für iPad und Mac. Spielprinzip, geplante Veröffentlichung, Preis und Pressekontakt.">
+  <title>Math16 · Pressemitteilung</title>
+  <style>
+    :root { color-scheme: light; --green: #245b40; --ink: #20372b; --muted: #59685e; --line: #dce6de; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f5f8f4; color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 17px; line-height: 1.65; }
+    .wrap { width: min(100% - 48px, 920px); margin-inline: auto; }
+    header { border-bottom: 1px solid var(--line); background: #fff; }
+    .brand { display: flex; align-items: center; gap: 14px; padding-block: 25px; }
+    .icon-wrap { position: relative; flex: 0 0 64px; width: 64px; height: 64px; }
+    .mark { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 14px; background: var(--green); color: white; font-size: 24px; font-weight: 750; letter-spacing: -1px; }
+    .app-icon { position: absolute; inset: 0; width: 64px; height: 64px; object-fit: contain; border-radius: 14px; box-shadow: 0 4px 10px rgb(0 0 0 / 20%); }
+    .brand-name { font-size: 24px; font-weight: 700; letter-spacing: -.5px; }
+    .brand-note { color: var(--muted); font-size: 14px; }
+    main { padding-block: 54px 64px; }
+    .eyebrow { margin: 0 0 8px; color: var(--green); font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; }
+    h1 { max-width: 720px; font-size: clamp(36px, 6vw, 48px); line-height: 1.15; letter-spacing: -1.5px; margin: 0 0 20px; }
+    .intro { max-width: 650px; margin: 0 0 28px; color: var(--muted); font-size: 19px; }
+    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-bottom: 36px; }
+    .button { display: inline-block; padding: 10px 20px; background: var(--green); color: white; border-radius: 10px; text-decoration: none; font-weight: 600; }
+    .button:hover { background: #19482f; }
+    .card { max-width: 720px; padding: 36px 40px; background: white; border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 8px 30px #20372b05; }
+    section + section { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--line); }
+    h2 { font-size: 19px; color: var(--green); line-height: 1.3; margin: 0 0 13px; }
+    p { margin: 0; }
+    p + p { margin-top: 12px; }
+    ol { margin: 0; padding-left: 24px; }
+    li + li { margin-top: 9px; }
+    .features { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+    .features span { background: #edf4ee; color: var(--green); padding: 5px 11px; border-radius: 7px; font-size: 14px; }
+    footer { border-top: 1px solid var(--line); padding-block: 22px; color: var(--muted); font-size: 14px; }
+    footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    footer nav a { display:inline-block }
+    a { color: var(--green); text-underline-offset: 4px; overflow-wrap: anywhere; }
+    a:focus-visible { outline: 3px solid #bc9636; outline-offset: 5px; }
+    @media (max-width: 520px) { .wrap { width: calc(100% - 32px); } main { padding-block: 36px 44px; } .card { padding: 26px 22px; border-radius: 14px; } .intro { font-size: 17px; } }
+  main.wrap { max-width: 720px; }
+    h1 { font-size:clamp(32px,5vw,44px); text-wrap:balance }
+    .intro { max-width:none }
+    button { font:inherit; border:0; cursor:pointer }
+    button:focus-visible { outline:3px solid #bc9636; outline-offset:5px }
+    .actions { margin-bottom:24px }
+    dl { display:grid; grid-template-columns: minmax(112px, 28%) 1fr; margin:0 }
+    dt,dd { margin:0; padding:7px 0; border-top:1px solid var(--line) }
+    dt { font-weight:600 }
+    address { font-style:normal }
+    @media(max-width:480px){ dl{display:block} dt{padding-bottom:0} dd{border:0;padding-top:0} }
+    /* Press screenshots - starts here */
+    .press-images { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px 20px; margin:24px 0 }
+    .press-images figure { margin:0; text-align:center; display:flex; flex-direction:column }
+    .press-images figure > a { display:grid; align-items:center; flex:1 }
+    .press-images img { width:100%; height:auto; border:1px solid var(--line); border-radius:10px }
+    .press-images figcaption { margin-top:10px; font-weight:600; color:var(--green) }
+    .press-images .button { display:block; width:fit-content; margin:8px auto 0; font-size:15px }
+    /* Press screenshots - ends here */
+    @media(max-width:520px){ .press-images { grid-template-columns:1fr } }
+    @media print {
+      @page {size:A4; margin:16mm}
+      body {font-size:11pt;line-height:1.35;background:white}
+      .wrap {width:100%} .brand {padding:0 0 10px}
+      main.wrap {padding:16px 0 0} h1 {font-size:23pt;margin-bottom:10px}
+      .intro {font-size:12pt;margin-bottom:15px}
+      .actions,footer,.web-only {display:none}
+      .card {padding:0;border:none;box-shadow:none}
+      section+section {margin-top:12px;padding-top:12px}
+      h2 {font-size:13pt;margin-bottom:5px} dt,dd{padding:3px 0}
+      section {break-inside:avoid}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap brand">
+      <div class="icon-wrap">
+        <span class="mark" aria-hidden="true">M16</span>
+        
+        <img class="app-icon" src="../images/math16-icon.png" alt="" width="64" height="64" onerror="this.hidden=true">
+      </div>
+      <div><div class="brand-name">Math16</div><div class="brand-note">Das Zahlenrätsel</div></div>
+    </div>
+  </header>
+  <main class="wrap" id="start">
+    <article aria-labelledby="headline">
+      <p class="eyebrow">Pressemitteilung · <time datetime="2026-12-13">13. Dezember 2026</time></p>
+      <h1 id="headline">Math16 bringt Zahlenrätsel mit bis zu 256 Feldern auf iPad und Mac</h1>
+      <p class="intro">Der unabhängige Entwickler Jost Anklamm kündigt Math16 für iPad und Mac an. Bei diesem Logikspiel verraten die Hinweise zwischen den Feldern, wie die gesuchten Zahlen zusammenhängen. Jedes Rätsel hat genau eine Lösung.</p>
+      <div class="actions">
+        <a class="button" href="#kontakt">Pressekontakt</a>
+        <a href="#bildmaterial">Bildmaterial</a>
+        <a href="spiel-der-woche.html">Spiel der Woche</a>
+        <button type="button" class="web-only" onclick="window.print()" style="background:none;color:var(--green);text-decoration:underline;text-underline-offset:4px;padding:0">Drucken / als PDF sichern</button>
+      </div>
+      <div class="card">
+        <section>
+          <h2>Wie eine Differenz zwei Zahlen verrät</h2>
+          <p>Auf einem 6 × 6 großen Spielfeld stehen die Zahlen 1 bis 6 zur Verfügung. Haben zwei benachbarte Felder die Differenz 5, kommen nur die 1 und die 6 infrage. Das Vorzeichen verrät, welche Zahl in welches Feld gehört.</p>
+          <p>Von dort aus geht es mit den nächsten Hinweisen weiter. Ist die 6 beispielsweise das Doppelte ihrer Nachbarzahl, muss dort eine 3 stehen. Auch Produkte und Summen helfen, weitere Felder zu füllen. Jede Zahl darf beliebig oft vorkommen, auch innerhalb einer Zeile oder Spalte.</p>
+        </section>
+        <section>
+          <h2>Vom ersten Versuch zum 16 × 16-Rätsel</h2>
+          <p>Vier Spielfeldgrößen und fünf Schwierigkeitsstufen bieten Raum für kurze Knobeleien und längere Partien. Wer bei einem Feld noch unsicher ist, kann mehrere mögliche Zahlen als Notizen eintragen. Mit der Zoomfunktion lassen sich einzelne Bereiche großer Rätsel vergrößern.</p>
+        </section>
+        <section>
+          <h2>Veröffentlichung und Preis</h2>
+          <p>Math16 ist als kostenloser Download im App Store geplant. Die Vollversion schaltet alle Spielfeldgrößen und Schwierigkeitsstufen für einmalig 6,99 € in Deutschland frei. Ein Abonnement ist nicht erforderlich.</p>
+          <dl style="margin-top:16px">
+            <dt>Plattformen</dt><dd>iPad und Mac</dd>
+            <dt>Sprachen</dt><dd>Deutsch und Englisch</dd>
+            <dt>Spielfelder</dt><dd>6 × 6, 9 × 9, 12 × 12 und 16 × 16</dd>
+            <dt>Spielstufen</dt><dd>Fünf Stufen von Training bis Experte</dd>
+          </dl>
+        </section>
+        <section id="bildmaterial" class="web-only">
+          <h2>Bildmaterial für die Presse</h2>
+          <p>Ein Klick auf die Vorschau öffnet den Screenshot in Originalgröße in einem neuen Tab. Dort lässt er sich auch ausdrucken.</p>
+          <div class="press-images">
+            <!-- Screenshot 6x6 -->
+            <figure>
+              <a href="../images/math16-sample-6x6.png" target="_blank" rel="noopener">
+                <img src="../images/math16-sample-6x6.png" alt="Math16 – Spielfeld 6 × 6 in Originalgröße öffnen" loading="lazy">
+              </a>
+              <figcaption>Spielfeld 6 × 6
+                <a class="button" href="../images/math16-sample-6x6.png" download aria-label="PNG herunterladen für 6 × 6">↓ PNG herunterladen</a>
+              </figcaption>
+            </figure>
+            <!-- Screenshot 9x9 -->
+            <figure>
+              <a href="../images/math16-sample-9x9.png" target="_blank" rel="noopener">
+                <img src="../images/math16-sample-9x9.png" alt="Math16 – Spielfeld 9 × 9 in Originalgröße öffnen" loading="lazy">
+              </a>
+              <figcaption>Spielfeld 9 × 9
+                <a class="button" href="../images/math16-sample-9x9.png" download aria-label="PNG herunterladen für 9 × 9">↓ PNG herunterladen</a>
+              </figcaption>
+            </figure>
+            <!-- Screenshot 12x12 -->
+            <figure>
+              <a href="../images/math16-sample-12x12.png" target="_blank" rel="noopener">
+                <img src="../images/math16-sample-12x12.png" alt="Math16 – Spielfeld 12 × 12 in Originalgröße öffnen" loading="lazy">
+              </a>
+              <figcaption>Spielfeld 12 × 12
+                <a class="button" href="../images/math16-sample-12x12.png" download aria-label="PNG herunterladen für 12 × 12">↓ PNG herunterladen</a>
+              </figcaption>
+            </figure>
+            <!-- Screenshot 16x16 -->
+            <figure>
+              <a href="../images/math16-sample-16x16.png" target="_blank" rel="noopener">
+                <img src="../images/math16-sample-16x16.png" alt="Math16 – Spielfeld 16 × 16 in Originalgröße öffnen" loading="lazy">
+              </a>
+              <figcaption>Spielfeld 16 × 16
+                <a class="button" href="../images/math16-sample-16x16.png" download aria-label="PNG herunterladen für 16 × 16">↓ PNG herunterladen</a>
+              </figcaption>
+            </figure>
+          </div>
+          <p class="web-only" style="margin-top:14px"><a href="../images/math16-icon.png" download="Math16-Icon.png">App-Icon herunterladen (PNG)</a></p>
+          <p style="font-size:14px;color:var(--muted)">Bildnachweis · Math16 © Jost Anklamm</p>
+        </section>
+        <section id="kontakt">
+          <h2>Pressekontakt</h2>
+          <address>Jost Anklamm · Entwickler von Math16<br>
+            <a href="mailto:info.anklamm@web.de">info.anklamm@web.de</a><br>
+            <a href="index.html">jostanklamm.github.io/Math16/de/</a>
+          </address>
+
+        </section>
+      </div>
+    </article>
+  </main>
+  <footer>
+    <div class="wrap">
+      <span>Math16 · © 2026 Jost Anklamm</span>
+      <nav aria-label="Weitere Informationen">
+        <a href="index.html">Math16</a> ·
+        <a href="spiel-der-woche.html">Spiel der Woche</a> ·
+        <a href="support.html">Support</a> ·
+        <a href="presse.html" aria-current="page">Presse</a> ·
+        <a href="datenschutz.html">Datenschutz</a> ·
+        <a href="impressum.html">Impressum</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
